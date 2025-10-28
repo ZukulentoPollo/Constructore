@@ -9,5 +9,14 @@ package com.espe.software.ejemplo.constructores;
  * @author labesp
  */
 public class Estudiante {
-    
+    private String nombre;
+    public Estudiante(String nombre){
+        this.nombre=nombre;
+    }
+    public Estudiante(Estudiante otro){
+        this.nombre=otro.nombre;
+    }
+    public String getNombre(){
+        return nombre;
+    }
 }
